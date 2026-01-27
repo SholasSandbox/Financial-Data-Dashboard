@@ -1,0 +1,23 @@
+alarm_sns_topic_arn = "arn:aws:sns:eu-west-2:464975959576:analytics-dev-alerts"
+alb_dns_name = "analytics-dev-alb-309308965.eu-west-2.elb.amazonaws.com"
+alb_logs_bucket_name = "analytics-dev-alb-logs-464975959576"
+app_asg_name = "analytics-dev-app-asg"
+db_endpoint = "vpc-analytics-dev-postgres.cb8ek8a2a1ia.eu-west-2.rds.amazonaws.com:5432"
+db_secret_arn = "arn:aws:secretsmanager:eu-west-2:464975959576:secret:analytics-dev/db-InK2mp"
+db_secret_id = "arn:aws:secretsmanager:eu-west-2:464975959576:secret:analytics-dev/db-InK2mp"
+module_app_target_group_arn = "arn:aws:elasticloadbalancing:eu-west-2:464975959576:targetgroup/analytics-dev-tg/32e79f5248d29b94"
+private_app_subnet_ids = [
+  "subnet-0f8814f5aa1b6d23d",
+  "subnet-06ced8a0e63d9521c",
+]
+private_data_subnet_ids = [
+  "subnet-0406c9be4dfa5afc6",
+  "subnet-0f4a560361646e26f",
+]
+public_subnet_ids = [
+  "subnet-0cb998e984c186d4a",
+  "subnet-0058b124a0c6bb533",
+]
+rds_endpoint = "vpc-analytics-dev-postgres.cb8ek8a2a1ia.eu-west-2.rds.amazonaws.com:5432"
+ssm_test_client_instance_id = "i-07e9e9877d0f65ddd"
+vpc_id = "vpc-09b898c553d6c5a3c"

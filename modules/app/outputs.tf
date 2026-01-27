@@ -1,0 +1,29 @@
+output "alb_dns_name" {
+  description = "ALB DNS name"
+  value       = aws_lb.this.dns_name
+}
+
+output "alb_zone_id" {
+  description = "ALB hosted zone ID (for Route53 alias)"
+  value       = aws_lb.this.zone_id
+}
+
+output "target_group_arn" {
+  description = "ALB target group ARN"
+  value       = aws_lb_target_group.app.arn
+}
+
+output "alb_arn_suffix" {
+  description = "ALB ARN suffix (for CloudWatch metrics dimensions)"
+  value       = aws_lb.this.arn_suffix
+}
+
+output "target_group_arn_suffix" {
+  description = "Target group ARN suffix (for CloudWatch metrics dimensions)"
+  value       = aws_lb_target_group.app.arn_suffix
+}
+
+output "app_asg_name" {
+  description = "Auto Scaling group name for the app"
+  value       = aws_autoscaling_group.app.name
+}
